@@ -1,4 +1,4 @@
-[![Windows Terminal](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![Windows Terminal](http://img.youtube.com/vi/yJnzskTSw2E/0.jpg)](http://www.youtube.com/watch?v=yJnzskTSw2E)
 
 ### Windows terminal
 
